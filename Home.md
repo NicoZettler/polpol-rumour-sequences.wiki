@@ -8,3 +8,4 @@
 ### Sources
 - [CLEARumor at SemEval-2019 Task 7: ConvoLving ELMo Against Rumors](https://arxiv.org/pdf/1904.03084.pdf)
 - [Adaptive Computation Time for Recurrent Neural Networks](https://arxiv.org/pdf/1603.08983.pdf)
+- [Comparing Fixed And Adaptive Computation Time For Recurrent Neural Networks](https://arxiv.org/pdf/1803.08165.pdf)
