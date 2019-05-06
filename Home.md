@@ -6,5 +6,5 @@
 - Create issues for whatever question we have towards another or to Ipek and Oul
 
 ### Sources
-- [CLEARumor at SemEval-2019 Task 7:ConvoLving ELMo Against Rumors](https://arxiv.org/pdf/1904.03084.pdf)
+- [CLEARumor at SemEval-2019 Task 7: ConvoLving ELMo Against Rumors](https://arxiv.org/pdf/1904.03084.pdf)
 - [Adaptive Computation Time for Recurrent Neural Networks](https://arxiv.org/pdf/1603.08983.pdf)
